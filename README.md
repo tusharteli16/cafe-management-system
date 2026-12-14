@@ -11,11 +11,11 @@ we are creating a web site of cafe mangement system, this will help u to find a 
 4. sumit
 5. pradeep
 ## Menu
-- Cold coffee = 300 [IMAGE](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3ZDjEohMnS799kdeiJpaoxFgKmf9DIu9Ox_RgT-kLBA&s=10)
-- Hot coffee = 250 [IMAGE](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCaotftyjJvcU0C4woeqqtF4h2D69jRrLYcvqNN1zLuw&s=10)
-- French fries = 200 [IMAGE](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmuzNpl9z1aUW1miJ8GJr7XUyqbl-1IidLG753-Dhxqg&s=10)
-- Burger = 280 [IMAGE](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjIQEzucTxUtJ8s6OD9_kL8aHXXDYUWk7p1Jo23PVBLQ&s)
-- Pizza = 300 [IMAGE](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJzw9L5R9nP_TercmA3y3eduH-oMAO2nuRYGKfWt8UoA&s=10)
+- Cold coffee = 300 ![IMAGE not found](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3ZDjEohMnS799kdeiJpaoxFgKmf9DIu9Ox_RgT-kLBA&s=10)
+- Hot coffee = 250 ![IMAGE not found](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCaotftyjJvcU0C4woeqqtF4h2D69jRrLYcvqNN1zLuw&s=10)
+- French fries = 200 ![IMAGE not found](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmuzNpl9z1aUW1miJ8GJr7XUyqbl-1IidLG753-Dhxqg&s=10)
+- Burger = 280 ![IMAGE not found](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjIQEzucTxUtJ8s6OD9_kL8aHXXDYUWk7p1Jo23PVBLQ&s)
+- Pizza = 300 ![IMAGE not found](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJzw9L5R9nP_TercmA3y3eduH-oMAO2nuRYGKfWt8UoA&s=10)
   
 ## Discount
 20% ON All
